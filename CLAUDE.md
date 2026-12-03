@@ -1,6 +1,6 @@
 # CLAUDE.md — autoridade2027
 
-Kit "Autoridade 2027": uma pessoa, oito vídeos (3 do problema, 3 do seu jeito, 2 de prova), um próximo passo e um placar por assunto. Autor dos commits: `inematds <inematds@gmail.com>`.
+Kit "Autoridade 2027": uma pessoa, oito vídeos (3 do problema, 3 do seu jeito, 2 de prova), um próximo passo e um placar por assunto. Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 - A história é de quem usa: nunca inventar caso, cliente, número ou depoimento. Sem promessa de renda.
 - Dados pessoais de quem usa ficam em `meus-dados/` (fora do git).

@@ -5,33 +5,34 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Autoridade 2027: fim dos influenciadores? Grave o que você viveu</title>
-<meta content="Kit grátis do INEMA. O profissional em 2027: a IA já responde o que está nos livros. Transforme a sua experiência em oito vídeos no YouTube para a pessoa certa." name="description"/>
+<meta content="Kit grátis do ARCKHÉ AI. O profissional em 2027: a IA já responde o que está nos livros. Transforme a sua experiência em oito vídeos no YouTube para a pessoa certa." name="description"/>
 <meta content="Autoridade 2027: fim dos influenciadores?" property="og:title"/>
-<meta content="A IA já sabe o que você sabe. Grave o que você viveu. Kit grátis no inema.club, direto na internet." property="og:description"/>
-<meta content="https://inematds.github.io/autoridade2027/guia/assets/banner.jpg" property="og:image"/>
+<meta content="A IA já sabe o que você sabe. Grave o que você viveu. Kit grátis no https://linnoff88-dev.github.io/arckhe-autoridade2027, direto na internet." property="og:description"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-autoridade2027/../capa/capa.png" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -53,7 +54,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -62,11 +63,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -159,7 +160,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -196,7 +197,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -278,12 +279,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -368,13 +369,13 @@
   @media (max-width:480px){.res{grid-template-columns:1fr}}
   .bloco.calcb{margin-top:22px}
 </style>
-<link href="https://inematds.github.io/autoridade2027/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/autoridade2027/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/autoridade2027/guia/es/" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/es/" hreflang="es" rel="alternate"/></head>
 <body>
 <div class="topo"><div class="wrap">
 <span class="marca">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-autoridade2027" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-autoridade2027" rel="noopener" target="_blank">PRO</a>
 </span>
 <nav aria-label="Seções" class="menu">
 <a href="#jeitos">8 vídeos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeos</a><a href="#prova">Medido</a>
@@ -393,7 +394,7 @@
 </h1>
 <p class="lead">O influenciador não acaba, mas em 2027 fica mais difícil um canal novo viver de anúncio no YouTube. E a IA responde em segundos o que você levou anos para estudar. O que ela não tem é a sua experiência. Este kit ajuda você a transformá-la em oito vídeos para a pessoa certa, aquela que precisa do que você faz.</p>
 </div>
-<figure class="f2"><img alt="Autoridade 2027: fim dos influenciadores? Grave o que você viveu" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Autoridade 2027: fim dos influenciadores? Grave o que você viveu" height="788" src="../capa/capa.png" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Ir para o pedido</a>
@@ -437,7 +438,7 @@
 </div>
 </div></section>
 <section id="passos"><div class="wrap">
-<figure class="largo topo-sec"><img alt="Os passos: uma pessoa, a pergunta dela, 3 vídeos do problema, 3 do seu jeito, 2 de prova e o placar" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<figure class="largo topo-sec"><img alt="Os passos: uma pessoa, a pergunta dela, 3 vídeos do problema, 3 do seu jeito, 2 de prova e o placar" height="788" loading="lazy" src="assets/../capa/capa.png" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">Como funciona</p>
 <h2>Da sua experiência ao primeiro vídeo, em 5 passos</h2>
@@ -596,7 +597,7 @@
 <p class="kicker">Na prática</p>
 <h2>Dois caminhos. Comece pelo mais simples.</h2>
 <h3 class="m">Caminho 1: no chat de IA que você já usa, até pelo celular</h3>
-<p class="sub">Cole no ChatGPT, no Claude ou no Gemini, troque o que está entre colchetes e responda a entrevista. Depois siga com os outros pedidos do <a href="https://github.com/inematds/autoridade2027/blob/main/PROMPTS.md" rel="noopener" target="_blank">PROMPTS.md</a>. Aqui não há programa: você confere a ficha lendo e anota contatos e clientes num caderno ou planilha.</p>
+<p class="sub">Cole no ChatGPT, no Claude ou no Gemini, troque o que está entre colchetes e responda a entrevista. Depois siga com os outros pedidos do <a href="https://github.com/linnoff88-dev/arckhe-autoridade2027/blob/main/PROMPTS.md" rel="noopener" target="_blank">PROMPTS.md</a>. Aqui não há programa: você confere a ficha lendo e anota contatos e clientes num caderno ou planilha.</p>
 <div class="pedido">
 <div class="pedido-barra">
 <p>O texto é para a IA. Você só copia.</p>
@@ -611,14 +612,14 @@
 <p>O texto é para a IA. Você só copia.</p>
 <button class="btn" id="copiar2" type="button"><span id="copiarTxt2">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt2">Leia o repositório https://github.com/inematds/autoridade2027 (README, PROMPTS.md e exemplos/ficha.json). Baixe o kit, rode os testes (python3 -m unittest discover -s testes) e me diga o resultado. Depois me entreviste com o pedido 1 do PROMPTS.md, uma pergunta por vez, e siga os pedidos 2, 3 e 4 comigo. Grave a minha ficha em meus-dados/ficha.json, rode o confere e me explique em linguagem simples o que falta. Não invente nenhum caso, cliente ou número: se eu não contei, pergunte. Não publique nada e não mande meus dados para lugar nenhum.</pre>
+<pre id="pedidoTxt2">Leia o repositório https://github.com/linnoff88-dev/arckhe-autoridade2027 (README, PROMPTS.md e exemplos/ficha.json). Baixe o kit, rode os testes (python3 -m unittest discover -s testes) e me diga o resultado. Depois me entreviste com o pedido 1 do PROMPTS.md, uma pergunta por vez, e siga os pedidos 2, 3 e 4 comigo. Grave a minha ficha em meus-dados/ficha.json, rode o confere e me explique em linguagem simples o que falta. Não invente nenhum caso, cliente ou número: se eu não contei, pergunte. Não publique nada e não mande meus dados para lugar nenhum.</pre>
 </div>
 <p class="sub">Nos dois caminhos: leia a ficha pronta, apague tudo o que você não viveu e grave o vídeo 1.</p>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>E os outros pedidos?</h3><p class="mut">São 6 ao todo, no <a href="https://github.com/inematds/autoridade2027/blob/main/PROMPTS.md" rel="noopener" target="_blank">PROMPTS.md</a>: entrevista, pessoa, pergunta, os 8 vídeos, roteiro e placar.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">No repositório <a href="https://github.com/inematds/autoridade2027" rel="noopener" target="_blank">github.com/inematds/autoridade2027</a>. A sua IA baixa com o pedido acima.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Comandos, arquivos e testes estão no <a href="https://github.com/inematds/autoridade2027#instalação-técnica" rel="noopener" target="_blank">README</a>.</p></div>
+<div class="bloco"><h3>E os outros pedidos?</h3><p class="mut">São 6 ao todo, no <a href="https://github.com/linnoff88-dev/arckhe-autoridade2027/blob/main/PROMPTS.md" rel="noopener" target="_blank">PROMPTS.md</a>: entrevista, pessoa, pergunta, os 8 vídeos, roteiro e placar.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">No repositório <a href="https://github.com/linnoff88-dev/arckhe-autoridade2027" rel="noopener" target="_blank">github.com/linnoff88-dev/arckhe-autoridade2027</a>. A sua IA baixa com o pedido acima.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Comandos, arquivos e testes estão no <a href="https://github.com/linnoff88-dev/arckhe-autoridade2027#instalação-técnica" rel="noopener" target="_blank">README</a>.</p></div>
 </div>
 </div></div></section>
 <section id="video"><div class="wrap">
@@ -651,15 +652,15 @@
 </div></div></section>
 <section class="fecho"><div class="wrap">
 <h2>Qual problema as pessoas sempre pedem para você resolver?</h2>
-<p>É aí que começa o seu vídeo 1. Este e outros kits são grátis no <a href="https://inema.club" rel="noopener" target="_blank">inema.club</a>, direto na internet.</p>
+<p>É aí que começa o seu vídeo 1. Este e outros kits são grátis no <a href="https://linnoff88-dev.github.io/arckhe-autoridade2027" rel="noopener" target="_blank">https://linnoff88-dev.github.io/arckhe-autoridade2027</a>, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
 <nav aria-label="Rodapé">
-<span>Autoridade 2027 · kit do INEMA</span>
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
-<a href="https://github.com/inematds/autoridade2027" rel="noopener" target="_blank">GitHub</a>
+<span>Autoridade 2027 · kit do ARCKHÉ AI</span>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-autoridade2027" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a href="https://github.com/linnoff88-dev/arckhe-autoridade2027" rel="noopener" target="_blank">GitHub</a>
 </nav>
 <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

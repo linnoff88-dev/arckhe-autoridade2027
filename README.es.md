@@ -2,19 +2,19 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![autoridade2027](guia/assets/banner-es.jpg)](https://inematds.github.io/autoridade2027/guia/es/)
+[![autoridade2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/es/)
 
 ## Qué es
 
 **Tienes una profesión y quieres que te busquen por lo que sabes hacer, aunque la IA responda todo.**
 Autoridad 2027 es un kit gratuito para convertir tu experiencia en ocho videos de YouTube dirigidos a una persona concreta: 3 sobre el problema de ella, 3 sobre tu manera de resolverlo y 2 de prueba. Sirve para profesionales liberales, para quienes trabajan en un oficio y para quienes están cambiando de carrera. Incluye los pedidos listos para tu IA, una ficha y un programa pequeño que revisa la ficha, hace la cuenta anuncio × cliente y arma el marcador por tema. Solo necesitas un celular y ganas de contar lo que has vivido.
 
-El kit no promete clientes ni ingresos. Guía completa: https://inematds.github.io/autoridade2027/guia/es/
+El kit no promete clientes ni ingresos. Guía completa: https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/es/
 
 ## Para empezar: pega este pedido en Claude Code (o en Codex)
 
 ```text
-Lee el repositorio https://github.com/inematds/autoridade2027 (README, PROMPTS.md y exemplos/ficha.json). Descarga el kit, ejecuta las pruebas (python3 -m unittest discover -s testes) y dime el resultado. Después hazme una entrevista con el pedido 1 de PROMPTS.md, una pregunta a la vez, y sigue conmigo los pedidos 2, 3 y 4. Guarda mi ficha en meus-dados/ficha.json, ejecuta el confere y explícame en lenguaje sencillo qué falta. No inventes ningún caso, cliente ni número: si no te lo conté, pregúntame. No publiques nada y no envíes mis datos a ningún lugar. Responde en español.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-autoridade2027 (README, PROMPTS.md y exemplos/ficha.json). Descarga el kit, ejecuta las pruebas (python3 -m unittest discover -s testes) y dime el resultado. Después hazme una entrevista con el pedido 1 de PROMPTS.md, una pregunta a la vez, y sigue conmigo los pedidos 2, 3 y 4. Guarda mi ficha en meus-dados/ficha.json, ejecuta el confere y explícame en lenguaje sencillo qué falta. No inventes ningún caso, cliente ni número: si no te lo conté, pregúntame. No publiques nada y no envíes mis datos a ningún lugar. Responde en español.
 ```
 
 Sin Claude Code ni Codex: abre el [PROMPTS.md](PROMPTS.md) (en portugués) y pega los pedidos en cualquier chat de IA.
@@ -52,4 +52,4 @@ La cuenta anuncio × cliente, con tus números:
 - `meus-dados/` queda fuera del git a propósito.
 - Pruebas: `python3 -m unittest discover -s testes` (15).
 
-Licencia MIT. Kit de [INEMA.CLUB](https://inema.club).
+Licencia MIT. Kit de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-autoridade2027).

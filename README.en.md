@@ -2,19 +2,19 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![autoridade2027](guia/assets/banner-en.jpg)](https://inematds.github.io/autoridade2027/guia/en/)
+[![autoridade2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/en/)
 
 ## What it is
 
 **You have a profession and you want to be sought out for what you know how to do, even with AI answering everything.**
 Authority 2027 is a free kit that turns your experience into eight YouTube videos for one specific person: 3 about their problem, 3 about your way of solving it, and 2 as proof. It works for independent professionals, people who work in a trade, and people changing careers. It includes ready-made prompts for your AI, a sheet, and a small program that checks the sheet, runs the ad × customer math, and builds the scoreboard by topic. You need a phone and a willingness to tell what you've lived through.
 
-The kit doesn't promise customers or income. Full guide: https://inematds.github.io/autoridade2027/guia/en/
+The kit doesn't promise customers or income. Full guide: https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/en/
 
 ## To get started: paste this request into Claude Code (or Codex)
 
 ```text
-Read the repository https://github.com/inematds/autoridade2027 (README, PROMPTS.md and exemplos/ficha.json). Download the kit, run the tests (python3 -m unittest discover -s testes) and tell me the result. Then interview me with request 1 from PROMPTS.md, one question at a time, and follow requests 2, 3 and 4 with me. Save my sheet in meus-dados/ficha.json, run the confere command and explain to me in plain language what is missing. Don't invent any case, client or number: if I haven't told you, ask. Don't publish anything and don't send my data anywhere. Answer in English.
+Read the repository https://github.com/linnoff88-dev/arckhe-autoridade2027 (README, PROMPTS.md and exemplos/ficha.json). Download the kit, run the tests (python3 -m unittest discover -s testes) and tell me the result. Then interview me with request 1 from PROMPTS.md, one question at a time, and follow requests 2, 3 and 4 with me. Save my sheet in meus-dados/ficha.json, run the confere command and explain to me in plain language what is missing. Don't invent any case, client or number: if I haven't told you, ask. Don't publish anything and don't send my data anywhere. Answer in English.
 ```
 
 Without Claude Code or Codex: open [PROMPTS.md](PROMPTS.md) (in Portuguese) and paste the prompts into any AI chat.
@@ -52,4 +52,4 @@ The ad × customer math, with your numbers:
 - `meus-dados/` is kept out of git on purpose.
 - Tests: `python3 -m unittest discover -s testes` (15).
 
-MIT License. Kit from [INEMA.CLUB](https://inema.club).
+MIT License. Kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-autoridade2027).
