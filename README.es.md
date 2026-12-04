@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![autoridade2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/es/)
+[![autoridade2027](https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/)](https://linnoff88-dev.github.io/arckhe-autoridade2027/guia/es/)
 
 ## Qué es
 
