@@ -52,4 +52,4 @@ The ad × customer math, with your numbers:
 - `meus-dados/` is kept out of git on purpose.
 - Tests: `python3 -m unittest discover -s testes` (15).
 
-MIT License. Kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-autoridade2027).
+MIT License. Kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-autoridade2027/).

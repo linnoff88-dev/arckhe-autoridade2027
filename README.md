@@ -52,4 +52,4 @@ A conta anúncio × cliente, com os seus números:
 - `meus-dados/` fica fora do git de propósito.
 - Testes: `python3 -m unittest discover -s testes` (15).
 
-Licença MIT. Kit do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-autoridade2027).
+Licença MIT. Kit do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-autoridade2027/).
